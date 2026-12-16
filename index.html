@@ -1,106 +1,97 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title<div style="font-size:17px;color:white;margin-top:10px;">ابتدائية الهيلة</div>> استوديو المبادرات والإبداع</title>
+<title>استوديو المبادرات والإبداع | ابتدائية الهيلة</title>
 <style>
 :root{
---turquoise:#28b9bd;
+--turquoise:#35b9bd;
 --blue:#3979b8;
 --purple:#47316f;
+--bg:#f3f5f8;
 --ink:#292d40;
 --muted:#777b8b;
---bg:#f3f5f8;
---white:#fff;
 }
 *{box-sizing:border-box}
 body{
-margin:0;
-font-family:Tahoma,Arial,sans-serif;
-background:var(--bg);
-color:var(--ink);
+margin:0;font-family:Tahoma,Arial,sans-serif;
+background:var(--bg);color:var(--ink)
 }
 header{
-background:linear-gradient(125deg,#27b9bd,#3979b8,#47316f);
-color:white;
-padding:30px 6%;
+background:linear-gradient(125deg,#35b9bd,#3979b8,#47316f);
+color:white;padding:30px 6%;
 border-radius:0 0 30px 30px;
 }
-.top{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:15px;
-flex-wrap:wrap;
-}
-.brand{font-size:25px;font-weight:bold}
+.brand{font-size:27px;font-weight:bold}
+.school{font-size:18px;margin-top:12px}
 header p{line-height:1.9;color:#f1f4ff}
+.top{
+display:flex;justify-content:space-between;
+align-items:center;gap:15px;flex-wrap:wrap
+}
 .header-actions{display:flex;gap:8px;flex-wrap:wrap}
 button{
-border:0;
-border-radius:12px;
-padding:12px 17px;
-font-family:inherit;
-font-size:14px;
-cursor:pointer;
+border:0;border-radius:12px;padding:12px 17px;
+font-family:inherit;font-size:14px;cursor:pointer
 }
-.primary{background:linear-gradient(110deg,var(--turquoise),var(--purple));color:white}
+.primary{
+background:linear-gradient(110deg,var(--turquoise),var(--purple));
+color:white
+}
 .light{background:white;color:var(--purple)}
-.outline{background:#fff;border:1px solid #ddd;color:var(--purple)}
+.outline{background:white;border:1px solid #ddd;color:var(--purple)}
 .container{max-width:1150px;margin:25px auto;padding:0 18px}
 .stats{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:14px;
-margin-bottom:25px;
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:14px;margin-bottom:25px
 }
 .stat{
 background:white;padding:20px;border-radius:17px;
-box-shadow:0 4px 15px #27304b0b;
+box-shadow:0 4px 15px #27304b0b
 }
-.stat strong{display:block;font-size:28px;color:var(--purple);margin-bottom:6px}
+.stat strong{
+display:block;font-size:28px;color:var(--purple);
+margin-bottom:6px
+}
 .stat span{color:var(--muted);font-size:13px}
 .section-title{font-size:21px;margin:30px 0 15px}
 .categories{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-gap:13px;
+display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:13px
 }
 .category{
 background:white;border-radius:17px;padding:17px;
 border:1px solid #edf0f4;cursor:pointer;
-transition:.2s;min-height:100px;
+transition:.2s;min-height:100px
 }
 .category:hover,.category.active{
-transform:translateY(-3px);
-border-color:var(--turquoise);
-box-shadow:0 5px 18px #3979b81c;
+transform:translateY(-3px);border-color:var(--turquoise);
+box-shadow:0 5px 18px #3979b81c
 }
 .category .emoji{font-size:25px}
 .category h3{font-size:14px;margin:10px 0 5px}
 .category small{color:var(--muted)}
-.toolbar{
-display:flex;gap:10px;flex-wrap:wrap;margin:17px 0;
-}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:17px 0}
 input,select,textarea{
 width:100%;padding:13px;border:1px solid #dfe2e9;
 border-radius:11px;font-family:inherit;font-size:14px;
-background:white;color:var(--ink);
+background:white;color:var(--ink)
 }
 .toolbar input{flex:1;min-width:180px}
 .toolbar select{width:auto;min-width:160px}
 .cards{
 display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:15px;
+gap:15px
 }
 .card{
 background:white;border-radius:17px;padding:18px;
-border:1px solid #eceef3;
+border:1px solid #eceef3
 }
 .tag{
 display:inline-block;background:#e9f8f7;color:#168c8c;
-padding:6px 10px;border-radius:20px;font-size:11px;
+padding:6px 10px;border-radius:20px;font-size:11px
 }
 .card h3{font-size:17px;margin:13px 0 8px}
 .card p{color:var(--muted);font-size:13px;line-height:1.8}
@@ -109,27 +100,33 @@ padding:6px 10px;border-radius:20px;font-size:11px;
 .card-actions button{padding:9px 12px;font-size:12px}
 .empty{
 background:white;padding:35px;border-radius:16px;
-text-align:center;color:var(--muted);grid-column:1/-1;
-line-height:2;
+text-align:center;color:var(--muted);
+grid-column:1/-1;line-height:2
 }
 .modal{
-display:none;position:fixed;inset:0;background:#17152d99;
-z-index:10;overflow:auto;padding:20px;
+display:none;position:fixed;inset:0;
+background:#17152d99;z-index:10;overflow:auto;padding:20px
 }
 .modal.show{display:flex;align-items:center;justify-content:center}
 .dialog{
 background:white;border-radius:20px;padding:23px;
-width:100%;max-width:550px;margin:auto;
+width:100%;max-width:550px;margin:auto
 }
 .dialog h2{margin-top:0;color:var(--purple)}
 .field{margin:14px 0}
-.field label{display:block;font-size:13px;margin-bottom:7px;font-weight:bold}
+.field label{
+display:block;font-size:13px;margin-bottom:7px;font-weight:bold
+}
 .dialog-actions{display:flex;gap:10px;margin-top:20px}
 .dialog-actions button{flex:1}
-footer{text-align:center;color:#85899a;font-size:12px;padding:35px 10px}
+footer{
+text-align:center;color:#777b8b;font-size:13px;
+padding:30px 12px;line-height:2
+}
+.credit{color:var(--purple);font-weight:bold}
 @media(max-width:600px){
 .stats{grid-template-columns:1fr}
-.brand{font-size:20px}
+.brand{font-size:21px}
 header{padding:25px 18px}
 }
 </style>
@@ -138,7 +135,10 @@ header{padding:25px 18px}
 
 <header>
 <div class="top">
+<div>
 <div class="brand">✨ استوديو المبادرات والإبداع</div>
+<div class="school">ابتدائية الهيلة</div>
+</div>
 <div class="header-actions">
 <button class="light" onclick="openForm()">＋ إضافة مبادرة</button>
 <button class="light" onclick="exportData()">حفظ نسخة احتياطية</button>
@@ -150,9 +150,18 @@ header{padding:25px 18px}
 <main class="container">
 
 <div class="stats">
-<div class="stat"><strong id="total">0</strong><span>إجمالي المبادرات</span></div>
-<div class="stat"><strong id="categoriesCount">9</strong><span>مجالات المبادرات</span></div>
-<div class="stat"><strong id="evidenceCount">0</strong><span>المبادرات الموثقة بروابط شواهد</span></div>
+<div class="stat">
+<strong id="total">0</strong>
+<span>إجمالي المبادرات</span>
+</div>
+<div class="stat">
+<strong>9</strong>
+<span>مجالات المبادرات</span>
+</div>
+<div class="stat">
+<strong id="evidenceCount">0</strong>
+<span>المبادرات الموثقة بالشواهد</span>
+</div>
 </div>
 
 <h2 class="section-title">🌟 مجالات الاستوديو</h2>
@@ -169,11 +178,13 @@ header{padding:25px 18px}
 </div>
 
 <div class="cards" id="cards"></div>
-
 </main>
 
 <footer>
-استوديو المبادرات والإبداع | مساحة للأثر والتميز المدرسي
+<div>استوديو المبادرات والإبداع</div>
+<div>ابتدائية الهيلة</div>
+<div class="credit">إعداد وتصميم: المساعد الإداري / حنان الدرهمي</div>
+<div>نحو بيئة مدرسية مبدعة وأثر مستدام ✨</div>
 </footer>
 
 <div class="modal" id="modal">
@@ -181,30 +192,37 @@ header{padding:25px 18px}
 <h2 id="formTitle">إضافة مبادرة جديدة</h2>
 <form id="initiativeForm">
 <input type="hidden" id="editId">
+
 <div class="field">
 <label>اسم المبادرة *</label>
 <input id="name" required placeholder="اكتبي اسم المبادرة">
 </div>
+
 <div class="field">
 <label>مجال المبادرة *</label>
 <select id="category" required></select>
 </div>
+
 <div class="field">
 <label>وصف المبادرة</label>
-<textarea id="description" rows="3" placeholder="اكتبي نبذة مختصرة عن المبادرة"></textarea>
+<textarea id="description" rows="3" placeholder="نبذة مختصرة عن المبادرة"></textarea>
 </div>
+
 <div class="field">
 <label>تاريخ التنفيذ</label>
 <input id="date" type="date">
 </div>
+
 <div class="field">
 <label>رابط الصور أو الفيديو أو الشواهد</label>
 <input id="evidence" type="url" placeholder="https://">
 </div>
+
 <div class="field">
 <label>اسم المنفذة أو المنسقة</label>
 <input id="owner" placeholder="اسم المنسقة">
 </div>
+
 <div class="dialog-actions">
 <button class="primary" type="submit">حفظ المبادرة</button>
 <button class="outline" type="button" onclick="closeForm()">إلغاء</button>
@@ -230,12 +248,16 @@ let initiatives=[];
 let activeCategory="";
 
 try{
-initiatives=JSON.parse(localStorage.getItem("creativeStudioData")||"[]");
-if(!Array.isArray(initiatives)) initiatives=[];
+initiatives=JSON.parse(
+localStorage.getItem("creativeStudioData")||"[]"
+);
+if(!Array.isArray(initiatives))initiatives=[];
 }catch(e){initiatives=[];}
 
 function save(){
-localStorage.setItem("creativeStudioData",JSON.stringify(initiatives));
+localStorage.setItem(
+"creativeStudioData",JSON.stringify(initiatives)
+);
 }
 
 function init(){
@@ -246,7 +268,14 @@ const category=document.getElementById("category");
 fields.forEach(([emoji,name])=>{
 const item=document.createElement("div");
 item.className="category";
-item.innerHTML=<div class="emoji">${emoji}</div><h3>${name}</h3><small>استعراض المبادرات ←</small>;
+const icon=document.createElement("div");
+icon.className="emoji";
+icon.textContent=emoji;
+const title=document.createElement("h3");
+title.textContent=name;
+const small=document.createElement("small");
+small.textContent="استعراض المبادرات ←";
+item.append(icon,title,small);
 item.onclick=()=>selectCategory(name);
 categories.appendChild(item);
 
@@ -264,45 +293,61 @@ function selectCategory(name){
 activeCategory=activeCategory===name?"":name;
 document.getElementById("filter").value=activeCategory;
 document.querySelectorAll(".category").forEach((el,i)=>{
-el.classList.toggle("active",fields[i][1]===activeCategory);
+el.classList.toggle(
+"active",fields[i][1]===activeCategory
+);
 });
-document.getElementById("listTitle").textContent=activeCategory?
-"📌 "+activeCategory:"📚 سجل المبادرات والإنجازات";
+document.getElementById("listTitle").textContent=
+activeCategory?"📌 "+activeCategory:"📚 سجل المبادرات والإنجازات";
 render();
 }
 
 function render(){
 const search=document.getElementById("search").value.trim().toLowerCase();
 const filter=document.getElementById("filter").value;
+
 const list=initiatives.filter(x=>
 (!filter||x.category===filter)&&
-(!search||(x.name+" "+x.description+" "+x.owner).toLowerCase().includes(search))
+(!search||(x.name+" "+x.description+" "+x.owner)
+.toLowerCase().includes(search))
 );
+
 document.getElementById("total").textContent=initiatives.length;
-document.getElementById("evidenceCount").textContent=initiatives.filter(x=>x.evidence).length;
+document.getElementById("evidenceCount").textContent=
+initiatives.filter(x=>x.evidence).length;
+
 const cards=document.getElementById("cards");
 cards.innerHTML="";
 
 if(!list.length){
-cards.innerHTML='<div class="empty">🌷 لا توجد مبادرات هنا حتى الآن.<br>ابدئي بإضافة مبادرتك الأولى!</div>';
+const empty=document.createElement("div");
+empty.className="empty";
+empty.textContent="🌷 لا توجد مبادرات هنا حتى الآن. ابدئي بإضافة مبادرتك الأولى!";
+cards.appendChild(empty);
 return;
 }
 
 list.forEach(x=>{
 const card=document.createElement("article");
 card.className="card";
+
 const tag=document.createElement("span");
 tag.className="tag";
 tag.textContent=x.category;
+
 const title=document.createElement("h3");
 title.textContent=x.name;
+
 const desc=document.createElement("p");
 desc.textContent=x.description||"لا يوجد وصف مضاف.";
+
 const date=document.createElement("div");
 date.className="date";
 date.textContent="تاريخ التنفيذ: "+(x.date||"غير محدد");
+
 const owner=document.createElement("p");
 owner.textContent=x.owner?"المنسقة: "+x.owner:"";
+
 const actions=document.createElement("div");
 actions.className="card-actions";
 
@@ -313,6 +358,7 @@ link.textContent="عرض الشواهد";
 link.onclick=()=>window.open(x.evidence,"_blank","noopener");
 actions.appendChild(link);
 }
+
 const edit=document.createElement("button");
 edit.className="outline";
 edit.textContent="تعديل";
@@ -343,6 +389,7 @@ document.getElementById("modal").classList.remove("show");
 
 document.getElementById("initiativeForm").onsubmit=function(e){
 e.preventDefault();
+
 const id=document.getElementById("editId").value;
 const data={
 id:id||String(Date.now()),
@@ -353,11 +400,13 @@ date:document.getElementById("date").value,
 evidence:document.getElementById("evidence").value.trim(),
 owner:document.getElementById("owner").value.trim()
 };
+
 if(id){
 initiatives=initiatives.map(x=>x.id===id?data:x);
 }else{
 initiatives.unshift(data);
 }
+
 save();
 closeForm();
 render();
@@ -366,6 +415,7 @@ render();
 function editItem(id){
 const x=initiatives.find(x=>x.id===id);
 if(!x)return;
+
 document.getElementById("editId").value=x.id;
 document.getElementById("name").value=x.name;
 document.getElementById("category").value=x.category;
@@ -385,7 +435,10 @@ render();
 }
 
 function exportData(){
-const blob=new Blob([JSON.stringify(initiatives,null,2)],{type:"application/json"});
+const blob=new Blob(
+[JSON.stringify(initiatives,null,2)],
+{type:"application/json"}
+);
 const url=URL.createObjectURL(blob);
 const a=document.createElement("a");
 a.href=url;
@@ -397,4 +450,4 @@ URL.revokeObjectURL(url);
 init();
 </script>
 </body>
-</html
+</html>
